@@ -3487,15 +3487,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@graasp/translations@npm:1.44.0":
-  version: 1.44.0
-  resolution: "@graasp/translations@npm:1.44.0"
-  peerDependencies:
-    i18next: ^23.8.1
-  checksum: 10/0694189deb22868b2be0c1a2791e2ea02bcfd3bcc3f63256832d613fd13a19d16ebc21d08256a2ba482d4829886c67e857caa9190f2c478c326ba12a6feb0a5f
-  languageName: node
-  linkType: hard
-
 "@graasp/ui@npm:5.0.0":
   version: 5.0.0
   resolution: "@graasp/ui@npm:5.0.0"
@@ -9689,7 +9680,6 @@ __metadata:
     "@graasp/apps-query-client": "npm:3.7.0"
     "@graasp/sdk": "npm:4.29.1"
     "@graasp/stylis-plugin-rtl": "npm:2.2.0"
-    "@graasp/translations": "npm:1.44.0"
     "@graasp/ui": "npm:5.0.0"
     "@json2csv/plainjs": "npm:7.0.6"
     "@mui/icons-material": "npm:5.18.0"
